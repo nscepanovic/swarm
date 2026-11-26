@@ -21,6 +21,15 @@ nisu izgovorena.
 
 ---
 
+## 2026-11-26 · Sinisin tast sklopio oko 400 ramova
+- Nemanja: jutros iznenadjenje, Sinisin tast je sam od sebe sklopio i zicao oko 400 ramova, spremne za utapanje satnih osnova. Ima iskustva jer radi sa Sinisom.
+- potvrdjeno: oko 400 ramova, sledeca faza je utapanje satnih osnova; Nemanja kaze oko 40 ramova po kosnici i 52 kosnice po kontejneru.
+- nije potvrdjeno: ime tasta, kad je utapanje.
+- materijal: fotka sa Vibera (Sinisa), nije na Drive-u
+- status: u draftu (content/posts/drafts/2026-11-hivebits-frames-father-in-law.md)
+
+---
+
 ## 2026-10-14 · Smart Start (Pametni pocetak), rok 16.11.
 - Nemanja pitao za Smart Start u vezi sa kucicama za oprasivace. Program Fonda za inovacionu delatnost: do 5,4M RSD po projektu, do 90% budzeta, tim 2-5 clanova, prototip/MVP.
 - potvrdjeno (iz objave sestog poziva, biznis.rs): rok za prijavu 16.11.2026. u 12:00, registracija na portalu do 13.11, prijava na engleskom, info sesije 22.10, 5.11, 12.11.
