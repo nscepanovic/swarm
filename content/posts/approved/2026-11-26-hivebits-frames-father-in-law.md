@@ -1,8 +1,8 @@
 ---
-date: ""
+date: "2026-11-26"
 time: "18:00"
 account: "hivebits_io"
-status: "draft"
+status: "approved"
 media: "fotka ramova u kutijama (Sinisa poslao preko Vibera, kod Nemanje, nije na Drive-u)"
 tweet_id: ""
 title: "Sinisin tast sklopio i zicao oko 400 ramova"

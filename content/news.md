@@ -26,7 +26,7 @@ nisu izgovorena.
 - potvrdjeno: oko 400 ramova, sledeca faza je utapanje satnih osnova; Nemanja kaze oko 40 ramova po kosnici i 52 kosnice po kontejneru.
 - nije potvrdjeno: ime tasta, kad je utapanje.
 - materijal: fotka sa Vibera (Sinisa), nije na Drive-u
-- status: u draftu (content/posts/drafts/2026-11-hivebits-frames-father-in-law.md)
+- status: odobreno, Nemanja objavljuje rucno 26.11 (content/posts/approved/2026-11-26-hivebits-frames-father-in-law.md)
 
 ---
 
